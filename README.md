@@ -58,7 +58,7 @@ GRAD-FLEET/
 ## 받는 방법
 
 ```bash
-git clone https://github.com/daybreaker42/GRAD-FLEET.git
+git clone https://github.com/KONKUK-GRAD-FLEET/GRAD-FLEET.git
 ```
 
 ## 저장소 안내
