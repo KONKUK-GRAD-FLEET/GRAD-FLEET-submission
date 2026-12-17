@@ -38,7 +38,7 @@
 ## 폴더 구성
 
 ```text
-GRAD-FLEET/
+GRAD-FLEET-submission/
 ├── README.md
 ├── 최종보고서/        최종보고서 DOCX·PDF
 └── 산출물/
@@ -58,7 +58,7 @@ GRAD-FLEET/
 ## 받는 방법
 
 ```bash
-git clone https://github.com/KONKUK-GRAD-FLEET/GRAD-FLEET.git
+git clone https://github.com/KONKUK-GRAD-FLEET/GRAD-FLEET-submission.git
 ```
 
 ## 저장소 안내
